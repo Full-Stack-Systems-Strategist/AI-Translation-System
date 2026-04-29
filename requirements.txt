@@ -1,0 +1,6 @@
+pyside6
+sentence-transformers
+faiss-cpu
+groq
+google-generativeai
+# Add other dependencies as needed
